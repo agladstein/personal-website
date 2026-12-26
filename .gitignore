@@ -28,6 +28,9 @@ hugo_stats.json
 # Dependencies
 node_modules/
 
+# Project-local tool shims and Hugo binary
+.tools/
+
 # ============================================================================
 # Environment & Configuration
 # ============================================================================

@@ -130,6 +130,59 @@ Tell Hugo Chat what you want in plain English. It generates structured pages wit
 > [!NOTE]
 > **New to Hugo?** No problem. You don't need to know Hugo — edit visually or write Markdown. Hugo is the engine under the hood that makes your site fast, secure, and free to host. [Learn more →](https://docs.ownable.dev/?utm_source=github&utm_medium=readme&utm_content=docs_academic-cv)
 
+### Local development
+
+The unmodified template was previously verified with Hugo Extended 0.162.1, Node.js 22.24.0, pnpm 10.14.0, and Go 1.23.4. The content-migrated site has not yet been build- or server-verified.
+
+#### System prerequisites
+
+- macOS with `curl`, `pkgutil`, and `shasum` available.
+- Go 1.19 or newer for the Hugo modules declared in `go.mod`. Go 1.23.4 is currently installed; Netlify uses Go 1.21.5.
+- mise 2026.12.16. Install the native Apple Silicon release into your user-local bin directory; this does not edit shell startup files or replace system Hugo or Node:
+
+```bash
+curl -fsSL https://mise.run | MISE_VERSION=v2026.12.16 MISE_INSTALL_ARCH=arm64 MISE_INSTALL_PATH="$HOME/.local/bin/mise" sh
+```
+
+The installed mise executable is not added to `PATH`; use `~/.local/bin/mise` in the commands below.
+
+#### Project-specific versions
+
+- Node.js 22.24.0 is pinned in [`mise.toml`](./mise.toml) and locked in [`mise.lock`](./mise.lock). mise stores it under your user-level data directory.
+- pnpm 10.14.0 is pinned by the existing `packageManager` field in `package.json`. The Corepack bundled with project Node.js 22.24.0 (0.37.0) creates shims only in the ignored `.tools/bin/` directory.
+- Hugo Extended 0.162.1 is downloaded from the official Hugo release and checksum-verified by [`install-hugo-extended.sh`](./scripts/install-hugo-extended.sh). Its executable is kept in ignored `.tools/`.
+- HugoBlox module versions remain pinned in `go.mod`.
+
+#### Initial project setup
+
+From the project root:
+
+```bash
+~/.local/bin/mise trust
+~/.local/bin/mise install --locked
+mkdir -p .tools/bin
+~/.local/bin/mise exec -- corepack enable --install-directory .tools/bin
+./scripts/install-hugo-extended.sh
+~/.local/bin/mise exec -- pnpm install --frozen-lockfile
+```
+
+The setup downloads the pinned tools and JavaScript dependencies. To verify the selected executables:
+
+```bash
+~/.local/bin/mise exec -- sh -c 'command -v node; node --version; command -v pnpm; pnpm --version; command -v hugo; hugo version'
+```
+
+#### Routine development
+
+Run the development server or build the site and its Pagefind index from the project root:
+
+```bash
+~/.local/bin/mise exec -- pnpm run dev
+~/.local/bin/mise exec -- pnpm run build
+```
+
+When intentionally changing a tool version, update `mise.toml`, regenerate and review the lockfile with `~/.local/bin/mise lock`, then install with `~/.local/bin/mise install --locked`.
+
 ---
 
 ## 💎 Go Premium

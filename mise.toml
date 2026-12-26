@@ -1,0 +1,5 @@
+[tools]
+node = "22.24.0"
+
+[env]
+_.path = [".tools/bin", ".tools/hugo/0.162.1/bin"]
