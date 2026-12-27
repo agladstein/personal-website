@@ -2,14 +2,14 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Ariella Gladstein
+  display: Ariella Gladstein, PhD
   given: Ariella
   family: Gladstein
 role: Research Scientist
 bio: My research interests include population genomics and computational biology.
 
 affiliations:
-  - name: University of North Carolina, Chapel Hill
+  - name: University of California, Los Angeles
 
 links:
   - icon: at-symbol
@@ -28,9 +28,19 @@ interests:
   - Machine Learning
 
 experience:
+  - role: Project Scientist
+    org: University of California, Los Angeles
+    start: "2025-07-01"
+    summary: "Los Angeles, CA. Project: Malaria simulations"
+  - role: Research Scientist
+    org: Embark Veterinary
+    start: "2021-01-01"
+    end: "2024-11-04"
+    summary: "Ithaca, NY. Project: Dog genetics"
   - role: Postdoctoral Researcher
     org: University of North Carolina, Chapel Hill
     start: "2018-08-28"
+    end: "2020-12-31"
     summary: "Chapel Hill, NC. Project: Using Deep Learning to infer demographic history from genomic data"
   - role: Graduate Student
     org: University of Arizona
@@ -51,7 +61,7 @@ experience:
     org: Beloit College
     start: "2007-08-10"
     end: "2011-05-18"
-    summary: "Beloit, WI. BS in Mathematical Biology and Russian (double major)."
+    summary: "Beloit, WI. Double major in Mathematical Biology and Russian"
 
 skills:
   - name: Skills
