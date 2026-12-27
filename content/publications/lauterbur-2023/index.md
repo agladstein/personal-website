@@ -46,7 +46,8 @@ authors:
 - D R Schrider
 - I Gronau
 tags: []
-categories: []
+categories:
+  - Coauthor
 date: '2023-01-01'
 featured: false
 draft: false

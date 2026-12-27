@@ -7,7 +7,8 @@ authors:
 - Ariella L Gladstein
 - Michael F Hammer
 tags: []
-categories: []
+categories:
+- First author
 date: '2019-01-01'
 lastmod: 2020-09-04T17:25:38-04:00
 featured: false

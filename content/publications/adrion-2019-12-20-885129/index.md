@@ -36,7 +36,8 @@ tags:
 - '"simulation"'
 - '"reproducibility"'
 - '"open source"'
-categories: []
+categories:
+- First author
 date: '2020-06-01'
 lastmod: 2020-09-04T17:25:37-04:00
 featured: false

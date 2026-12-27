@@ -27,41 +27,59 @@ interests:
   - Computational Biology
   - Machine Learning
 
+education:
+  - degree: PhD in Ecology and Evolutionary Biology
+    institution: University of Arizona
+    year: "2018"
+  - degree: BS in Mathematical Biology and Russian
+    institution: Beloit College
+    year: "2011"
+
 experience:
   - role: Project Scientist
     org: University of California, Los Angeles
+    icon: hero/briefcase
     start: "2025-07-01"
-    summary: "Los Angeles, CA. Project: Malaria simulations"
+    summary: Malaria simulations
   - role: Research Scientist
     org: Embark Veterinary
+    icon: hero/briefcase
     start: "2021-01-01"
     end: "2024-11-04"
-    summary: "Ithaca, NY. Project: Dog genetics"
+    summary: Dog genetics
   - role: Postdoctoral Researcher
     org: University of North Carolina, Chapel Hill
+    icon: hero/briefcase
     start: "2018-08-28"
     end: "2020-12-31"
-    summary: "Chapel Hill, NC. Project: Using Deep Learning to infer demographic history from genomic data"
+    summary: Using deep learning to infer demographic history from genomic data
   - role: Graduate Student
     org: University of Arizona
+    icon: hero/academic-cap
     start: "2011-08-10"
     end: "2018-06-18"
-    summary: "Tucson, AZ. PhD in Ecology and Evolutionary Biology. Dissertation: Inference of recent demographic history of population isolates using genome-wide high density SNP arrays and whole genome sequences"
+    summary: |
+      **Degree:** PhD in Ecology and Evolutionary Biology\
+      **Dissertation:** Inference of recent demographic history of population isolates using genome-wide high density SNP arrays and whole genome sequences
   - role: Lab Technician Intern
     org: Russian Academy of Medical Sciences
+    icon: hero/beaker
     start: "2009-01-10"
     end: "2009-12-18"
-    summary: "Moscow, Russia. Laboratory of Population Genetics"
+    summary: Laboratory of Population Genetics
   - role: Exchange Student
     org: Moscow State University
+    icon: hero/globe-alt
     start: "2009-09-10"
     end: "2009-12-18"
-    summary: "Moscow, Russia. Department of Genetics"
+    summary: Department of Genetics
   - role: Undergraduate Student
     org: Beloit College
+    icon: hero/academic-cap
     start: "2007-08-10"
     end: "2011-05-18"
-    summary: "Beloit, WI. Double major in Mathematical Biology and Russian"
+    summary: |
+      **Degree:** BS in Mathematical Biology and Russian (double major)
 
 skills:
   - name: Skills

@@ -54,6 +54,7 @@ timeout: 600000
 taxonomies:
   tag: tags
   publication_type: publication_types
+  category: categories
 markup:
   _merge: deep
   highlight:

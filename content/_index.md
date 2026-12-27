@@ -24,36 +24,77 @@ sections:
       headings:
         about: About me
         interests: Research interests
+        education: Education
     design:
       background:
         gradient_mesh:
-          enable: true
+          enable: false
+      spacing:
+        padding: ["75px", "0", "75px", "0"]
       name:
-        size: md
+        size: sm
       avatar:
-        size: medium
+        size: large
         shape: circle
+  - block: features
+    id: skills
+    content:
+      title: Skills
+      items:
+        - name: Python
+          icon: hb/python
+          description: ""
+        - name: Command line
+          icon: hero/command-line
+          description: ""
+        - name: Git
+          icon: devicon/git
+          description: ""
+        - name: HPC/HTC
+          icon: hero/circle-stack
+          description: ""
+        - name: Cloud Computing
+          icon: hero/cloud
+          description: ""
+        - name: Containers
+          icon: devicon/docker
+          description: ""
+        - name: Genomics
+          icon: hero/beaker
+          description: ""
+        - name: Data Science
+          icon: hero/chart-bar
+          description: ""
+    design:
+      layout: grid
   - block: resume-experience
     id: experience
     content:
       username: me
     design:
       date_format: 'Jan 2006'
-  - block: resume-skills
-    id: skills
-    content:
-      title: Skills
-      username: me
   - block: collection
     id: publications
     content:
-      title: Publications
+      title: First-author Publications
+      count: 0
       filters:
         folders:
           - publications
-      count: 10
+        category: First author
     design:
-      view: citation
+      view: date-title-summary
+  - block: collection
+    id: coauthored-publications
+    content:
+      title: Coauthored Publications
+      count: 0
+      filters:
+        folders:
+          - publications
+        category: Coauthor
+    design:
+      view: date-title-summary
   - block: collection
     id: talks
     content:
