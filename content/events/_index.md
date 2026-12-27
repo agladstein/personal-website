@@ -1,7 +1,8 @@
 ---
 title: Recent & Upcoming Talks
 cms_exclude: true
-#url: talk
+aliases:
+  - /talk/
 
 # View
 view: card

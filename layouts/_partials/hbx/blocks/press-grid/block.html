@@ -1,0 +1,31 @@
+{{ $page := .wcPage }}
+{{ $content := .wcBlock.content }}
+{{ $items := index $content "items" }}
+
+{{ if not (reflect.IsSlice $items) }}
+  {{ errorf "press-grid block on %s requires content.items to be a list" $page.File.Path }}
+{{ end }}
+
+<div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+  {{ with index $content "title" }}
+    <h2 class="mb-10 text-center text-3xl font-bold text-gray-900 dark:text-white">{{ . }}</h2>
+  {{ end }}
+  <ul class="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-4">
+    {{ range $items }}
+      {{ $title := strings.TrimSpace (printf "%v" (index . "title")) }}
+      {{ $url := strings.TrimSpace (printf "%v" (index . "url")) }}
+      {{ if or (eq $title "") (eq $url "") }}
+        {{ errorf "press-grid items on %s require a title and url" $page.File.Path }}
+      {{ end }}
+      {{ if not (in (slice "http" "https") (urls.Parse $url).Scheme) }}
+        {{ errorf "press-grid item URL must use http or https on %s: %s" $page.File.Path $url }}
+      {{ end }}
+      <li class="text-center">
+        <a href="{{ $url | safeURL }}" target="_blank" rel="noopener noreferrer" class="group flex h-full flex-col items-center gap-3 text-gray-700 dark:text-gray-200">
+          {{ partial "functions/get_icon" (dict "name" "hero/newspaper" "attributes" "class=\"h-8 w-8 text-gray-500 transition-colors group-hover:text-primary-600 dark:text-gray-400 dark:group-hover:text-primary-400\" aria-hidden=\"true\"") }}
+          <span class="max-w-xs text-sm leading-6 group-hover:text-primary-600 dark:group-hover:text-primary-400">{{ $title }}</span>
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+</div>

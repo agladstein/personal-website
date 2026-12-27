@@ -1,6 +1,10 @@
 ---
 title: Publications
 cms_exclude: true
+aliases:
+  - /publication/
+  - /publication-type/2/
+  - /publication-type/7/
 
 # View.
 view: citation
