@@ -12,15 +12,18 @@ affiliations:
   - name: University of California, Los Angeles
 
 links:
-  - icon: at-symbol
-    url: mailto:algladstein@gmail.com
-    label: Email
-  - icon: brands/x
-    url: https://twitter.com/agladstein89
+  - icon: brands/bluesky
+    url: https://bsky.app/profile/agladstein.bsky.social
+    label: Bluesky
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?hl=en&user=CttUBNkAAAAJ&authuser=1&gmla=AJsN-F4QYnKeG-pk8wTYDSCVMrbjxbTZxoq9m05zZSA8kNSsuugLLR60NwxVcuk6vOHnQRy3yA3zGYRl95CV9N7-wHzKyRRnhbJ_Czj_3uFPbtuiP5XY5s8&sciund=17254088674090098513
+    label: Google Scholar
   - icon: brands/github
     url: https://github.com/agladstein
+    label: GitHub
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/ariella-gladstein/
+    label: LinkedIn
 
 interests:
   - Population Genomics
